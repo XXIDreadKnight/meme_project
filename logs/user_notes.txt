@@ -1,0 +1,4 @@
+[2026-06-05 20:28:34] User: dato | Note: this user is funny
+[2026-06-05 20:28:58] User: AdminTest | Note: im funny
+[2026-06-05 21:00:38] Admin: AdminTest | Target: dato | Note: dato bato
+[2026-06-05 21:38:42] Admin: AdminTest | Target: gio | Note: es axalia

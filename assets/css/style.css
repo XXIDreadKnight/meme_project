@@ -1,0 +1,171 @@
+:root {
+    --bg-dark: #121212; /* HEX */
+    --accent: hsla(210, 100%, 50%, 1); /* HSL */
+    --card-bg: rgba(255, 255, 255, 0.05); /* RGBA */
+    --text-main: #e0e0e0;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Flexbox Layout */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5%;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+/* CSS3 Animation & Transform */
+.meme-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transition */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5); /* Box Shadow */
+}
+
+.meme-card:hover {
+    transform: translateY(-10px) scale(1.02); /* Transform */
+    box-shadow: 0 8px 25px var(--accent);
+}
+
+/* Responsive Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Keyframe Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+/* Form Styling */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #1e1e1e;
+    color: white;
+}
+
+/*buttons and containers*/
+
+.container { padding: 50px 5%; }
+
+.btn-main {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+.form-container {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* Color Palette Requirement (HEX, RGBA, HSL) */
+.accent-box {
+    background: var(--accent); /* HSL */
+    color: #ffffff; /* HEX */
+    border: 1px solid rgba(255,255,255,0.2); /* RGBA */
+}
+
+/* Specific Animation Requirement */
+@keyframes glow {
+    0% { box-shadow: 0 0 5px var(--accent); }
+    50% { box-shadow: 0 0 20px var(--accent); }
+    100% { box-shadow: 0 0 5px var(--accent); }
+}
+
+.btn-main:hover {
+    animation: glow 1.5s infinite; /* Animation */
+    transform: scale(1.05); /* Transform */
+    transition: all 0.3s ease; /* Transition */
+}
+
+/* Navigation layout (No tables!) */
+nav {
+    display: flex; /* Modern layout */
+    align-items: center;
+}
+
+/* Color Harmony Requirement */
+:root {
+    --bg: #0d1117;           /* HEX */
+    --glass: rgba(255, 255, 255, 0.05); /* RGBA */
+    --accent-hsl: hsl(210, 100%, 50%); /* HSL */
+}
+
+/* Multi-color Glow Animation */
+.meme-card:hover {
+    transform: scale(1.05);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    /* Uses the dynamic variable set in PHP */
+    box-shadow: 0 0 20px var(--card-glow);
+    border: 1px solid var(--card-glow);
+}
+
+.tag-badge {
+    font-size: 0.7rem;
+    background: var(--glass);
+    padding: 3px 8px;
+    border-radius: 5px;
+    margin-right: 5px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Gradients Requirement */
+.btn-main {
+    background: linear-gradient(45deg, #007bff, #00d4ff); /* Gradient */
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.meme-card {
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+}
+
+.meme-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--card-glow);
+    box-shadow: 0 10px 30px var(--card-glow);
+}
